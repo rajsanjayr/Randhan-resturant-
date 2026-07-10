@@ -1,0 +1,6 @@
+{
+  "name": "Randhan Restaurant",
+  "description": "Premium digital experience for Randhan Restaurant in Baksa, Assam, India. Features dynamic menus, reservations, food gallery, directions, and Michelin-star standard design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
